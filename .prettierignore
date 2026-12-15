@@ -1,0 +1,6 @@
+node_modules
+pnpm-lock.yaml
+# Generated files: the build writes them byte for byte and the manifest hashes them.
+dataset
+results
+bench-out

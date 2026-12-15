@@ -1,0 +1,26 @@
+{
+  "name": "drawlet-bench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An open, firewall-agnostic benchmark for AI-agent wallet security.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "packageManager": "pnpm@10.23.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "bench": "node packages/harness/src/cli.ts",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck && tsc -p tsconfig.json",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0"
+  }
+}

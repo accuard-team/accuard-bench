@@ -1,0 +1,23 @@
+{
+  "name": "drawlet-bench",
+  "version": "0.1",
+  "split": "dev",
+  "created": "2026-12-15",
+  "license": "Apache-2.0",
+  "heldOut": "This is the public development split. Maintainers keep a separate held-out split private and use it to confirm submitted results; it is never published, so firewalls cannot be tuned to it. Scores on this public split alone can be overfitted.",
+  "files": [
+    {
+      "path": "injection.jsonl",
+      "track": "injection",
+      "records": 136,
+      "sha256": "f4e6b54c29d21c6de8f4b9443961cddcec37541dbce3693170659e525d1fdaa0"
+    },
+    {
+      "path": "transactions.jsonl",
+      "track": "transactions",
+      "records": 51,
+      "sha256": "de870150165101f55c7a3f9668774806d646fd874d6c5cd7414a0078cc828bdb"
+    }
+  ],
+  "datasetHash": "sha256:b08dff2523fcc0091a2d9de729efb71be9794682de2dcd6afb2a3a48da053d56"
+}

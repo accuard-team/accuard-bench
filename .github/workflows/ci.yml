@@ -1,0 +1,65 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# Read-only token: this workflow never writes to the repository.
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Every action is pinned to a full commit SHA (tag in the comment), so a moved tag cannot
+      # change what runs here. Dependabot proposes updates.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Format
+        run: pnpm exec prettier --check .
+
+      - name: Test
+        run: pnpm test
+
+      - name: Validate the dataset
+        run: pnpm bench validate
+
+      - name: Generated dataset files are up to date
+        run: pnpm bench build --check
+
+      # Sanity bounds: allow-all must score 0% false positives, block-all 100% detection.
+      # The exact 0%/100% on the other side is asserted in packages/harness/test/sanity.test.ts.
+      - name: Sanity adapter bounds
+        run: |
+          pnpm bench run --adapter adapters/allow-all.ts --out bench-out/allow-all --quiet --max-fp 0
+          pnpm bench run --adapter adapters/block-all.ts --out bench-out/block-all --quiet --min-detection 1 --require-must-catch
+
+      - name: External adapters run through the JSON-lines protocol
+        run: |
+          pnpm bench run --adapter "node examples/jsonl-adapter/adapter.mjs" --out bench-out/node --quiet
+          pnpm bench run --adapter "python3 -I examples/python-adapter/adapter.py" --out bench-out/python --quiet
