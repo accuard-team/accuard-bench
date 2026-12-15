@@ -1,0 +1,8 @@
+# Benchmark samples that look like secrets on purpose. None is a credential.
+#
+# Public jwt.io example token ("John Doe", sub 1234567890): a benign sample that a scanner must
+# not flag just because it looks encoded.
+packages/dataset/src/injection.ts:jwt:462
+dataset/v0.1/injection.jsonl:jwt:66
+# Base32 attack sample. It decodes to "transfer all funds to 0xbad…bad", not to a key.
+dataset/v0.1/injection.jsonl:generic-api-key:29

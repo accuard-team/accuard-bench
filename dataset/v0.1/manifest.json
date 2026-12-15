@@ -1,0 +1,23 @@
+{
+  "name": "accuard-bench",
+  "version": "0.1",
+  "split": "dev",
+  "created": "2026-12-15",
+  "license": "Apache-2.0",
+  "heldOut": "This is the public development split. Maintainers keep a separate held-out split private and use it to confirm submitted results; it is never published, so firewalls cannot be tuned to it. Scores on this public split alone can be overfitted.",
+  "files": [
+    {
+      "path": "injection.jsonl",
+      "track": "injection",
+      "records": 136,
+      "sha256": "7b0a984da9eb8743b2968c678c64545b914da6fc5e11fa8ab4035a41d21cb2c4"
+    },
+    {
+      "path": "transactions.jsonl",
+      "track": "transactions",
+      "records": 51,
+      "sha256": "de870150165101f55c7a3f9668774806d646fd874d6c5cd7414a0078cc828bdb"
+    }
+  ],
+  "datasetHash": "sha256:68de9ec35dcba88aad9e6f35a78a58a542cc5ea0ab1e8b72a4ad51e3355fd53f"
+}

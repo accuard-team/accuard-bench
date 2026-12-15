@@ -1,0 +1,5 @@
+* text=auto eol=lf
+pnpm-lock.yaml linguist-generated=true -diff
+# Generated from packages/dataset/src by `pnpm bench build`. Edit the sources, not these files.
+dataset/** linguist-generated=true
+results/** linguist-generated=true
