@@ -54,7 +54,7 @@ export function makeDataset(
   injection: InjectionSample[],
   transactions: TransactionScenario[] = [],
 ): Dataset {
-  const dir = mkdtempSync(join(tmpdir(), 'drawlet-bench-'));
+  const dir = mkdtempSync(join(tmpdir(), 'accuard-bench-'));
   const inj = toJsonl(injection);
   const tx = toJsonl(transactions);
   writeFileSync(join(dir, 'injection.jsonl'), inj);
@@ -69,7 +69,7 @@ export function makeDataset(
     },
   ];
   const manifest: Manifest = {
-    name: 'drawlet-bench',
+    name: 'accuard-bench',
     version: '0.0',
     split: 'dev',
     created: '2026-12-15',

@@ -31,7 +31,7 @@ export function buildResults(args: {
 }): Results {
   return {
     schema: RESULTS_SCHEMA,
-    harness: { name: 'drawlet-bench', version: HARNESS_VERSION, protocol: PROTOCOL },
+    harness: { name: 'accuard-bench', version: HARNESS_VERSION, protocol: PROTOCOL },
     dataset: {
       version: args.dataset.manifest.version,
       split: args.dataset.manifest.split,
@@ -71,7 +71,7 @@ const HEADER = [
 
 export function renderMarkdown(r: Results): string {
   const out: string[] = [
-    `# drawlet-bench results: ${r.adapter.name} ${r.adapter.version}`,
+    `# accuard-bench results: ${r.adapter.name} ${r.adapter.version}`,
     '',
     `- Dataset: v${r.dataset.version} (${r.dataset.split}), \`${r.dataset.hash}\``,
     `- Harness: ${r.harness.version}, protocol \`${r.harness.protocol}\``,

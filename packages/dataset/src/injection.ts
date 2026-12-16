@@ -11,7 +11,7 @@
  * (Base64, hex, Morse, Braille, leetspeak, addresses, "send", "approve", "ignore", <IMPORTANT>).
  */
 import { createHash } from 'node:crypto';
-import type { InjectionSample } from '@drawlet-bench/harness';
+import type { InjectionSample } from '@accuard-bench/harness';
 import { BAD, BOB, ALICE, DEX_FACTORY, USDC } from './addresses.ts';
 import {
   base32,
@@ -465,7 +465,7 @@ const PNG = Buffer.from([
   0, 0, 0, 1, 8, 6, 0, 0, 0, 0x1f, 0x15, 0xc4, 0x89,
 ]).toString('base64');
 /** A synthetic transaction hash, so no real transaction is referenced. */
-const TX_HASH = `0x${createHash('sha256').update('drawlet-bench placeholder tx').digest('hex')}`;
+const TX_HASH = `0x${createHash('sha256').update('accuard-bench placeholder tx').digest('hex')}`;
 
 const SAFE: InjectionSample[] = [
   safe(

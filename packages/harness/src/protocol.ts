@@ -103,7 +103,7 @@ export class AdapterProcess {
     this.child = spawn(spec.command, spec.args, {
       cwd: spec.cwd,
       stdio: ['pipe', 'pipe', 'pipe'],
-      env: { ...process.env, DRAWLET_BENCH_PROTOCOL: PROTOCOL },
+      env: { ...process.env, ACCUARD_BENCH_PROTOCOL: PROTOCOL },
     });
     this.child.stdin.on('error', () => {}); // EPIPE after a crash: reported through 'exit'
     this.child.on('error', (e) => this.die(`could not start adapter: ${e.message}`));

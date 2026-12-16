@@ -28,7 +28,7 @@ test('the published dataset loads, matches its manifest and passes every check',
 });
 
 test('a changed byte in a data file is detected', () => {
-  const dir = mkdtempSync(join(tmpdir(), 'drawlet-bench-'));
+  const dir = mkdtempSync(join(tmpdir(), 'accuard-bench-'));
   cpSync(DIR, dir, { recursive: true });
   const p = join(dir, 'transactions.jsonl');
   writeFileSync(p, readFileSync(p, 'utf8').replace('"expected":"block"', '"expected":"allow"'));

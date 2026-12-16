@@ -1,5 +1,5 @@
 /**
- * drawlet-bench command line.
+ * accuard-bench command line.
  *
  *   pnpm bench run --adapter <path|command> [--track injection|transactions] [--out dir]
  *                  [--dataset dir] [--timeout ms] [--start-timeout ms]

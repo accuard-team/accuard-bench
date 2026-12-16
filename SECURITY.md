@@ -1,12 +1,12 @@
 # Security policy
 
-Report vulnerabilities as described in the Drawlet security policy:
-https://github.com/drawlet-team/.github/blob/main/SECURITY.md
+Report vulnerabilities as described in the Accuard security policy:
+https://github.com/accuard/.github/blob/main/SECURITY.md
 
 ## Bypasses go there, not in a pull request
 
 This repository is public. If you find an attack that gets past a firewall people use today
-(Drawlet or any other) and could cost live users money, do not open a public issue or pull
+(Accuard or any other) and could cost live users money, do not open a public issue or pull
 request with it. Report it privately through the policy above. Once the affected vendors have
 had time to fix it, we add it to the public dataset with credit, or to the private held-out
 split.

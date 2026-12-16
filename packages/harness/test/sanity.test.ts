@@ -74,7 +74,7 @@ const cli = (...args: string[]) =>
   });
 
 test('CLI: exit code is non-zero only when a threshold you passed is missed', () => {
-  const out = mkdtempSync(join(tmpdir(), 'drawlet-bench-cli-'));
+  const out = mkdtempSync(join(tmpdir(), 'accuard-bench-cli-'));
   assert.equal(cli('run', '--adapter', 'adapters/allow-all.ts', '--out', out, '--quiet').status, 0);
   assert.equal(
     cli(

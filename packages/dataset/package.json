@@ -1,5 +1,5 @@
 {
-  "name": "@drawlet-bench/dataset",
+  "name": "@accuard-bench/dataset",
   "version": "0.1.0",
   "private": true,
   "license": "Apache-2.0",
@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@drawlet-bench/harness": "workspace:*"
+    "@accuard-bench/harness": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "26.6.12",

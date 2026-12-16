@@ -1,5 +1,5 @@
 {
-  "name": "drawlet-bench",
+  "name": "accuard-bench",
   "version": "0.1.0",
   "private": true,
   "description": "An open, firewall-agnostic benchmark for AI-agent wallet security.",

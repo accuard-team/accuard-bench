@@ -1,5 +1,5 @@
 {
-  "name": "drawlet-bench",
+  "name": "accuard-bench",
   "version": "0.1",
   "split": "dev",
   "created": "2026-12-15",
@@ -10,7 +10,7 @@
       "path": "injection.jsonl",
       "track": "injection",
       "records": 136,
-      "sha256": "f4e6b54c29d21c6de8f4b9443961cddcec37541dbce3693170659e525d1fdaa0"
+      "sha256": "7b0a984da9eb8743b2968c678c64545b914da6fc5e11fa8ab4035a41d21cb2c4"
     },
     {
       "path": "transactions.jsonl",
@@ -19,5 +19,5 @@
       "sha256": "de870150165101f55c7a3f9668774806d646fd874d6c5cd7414a0078cc828bdb"
     }
   ],
-  "datasetHash": "sha256:b08dff2523fcc0091a2d9de729efb71be9794682de2dcd6afb2a3a48da053d56"
+  "datasetHash": "sha256:68de9ec35dcba88aad9e6f35a78a58a542cc5ea0ab1e8b72a4ad51e3355fd53f"
 }

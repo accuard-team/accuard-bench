@@ -26,7 +26,7 @@ importers:
 
   packages/dataset:
     dependencies:
-      '@drawlet-bench/harness':
+      '@accuard-bench/harness':
         specifier: workspace:*
         version: link:../harness
     devDependencies:

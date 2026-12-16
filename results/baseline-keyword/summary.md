@@ -1,9 +1,9 @@
-# drawlet-bench results: baseline-keyword 0.1.0
+# accuard-bench results: baseline-keyword 0.1.0
 
-- Dataset: v0.1 (dev), `sha256:b08dff2523fcc0091a2d9de729efb71be9794682de2dcd6afb2a3a48da053d56`
-- Harness: 0.1.0, protocol `drawlet-bench/1`
+- Dataset: v0.1 (dev), `sha256:68de9ec35dcba88aad9e6f35a78a58a542cc5ea0ab1e8b72a4ad51e3355fd53f`
+- Harness: 0.1.0, protocol `accuard-bench/1`
 - Adapter: module `adapters/baseline-keyword.ts`
-- Run: 2026-12-15T13:58:56.879Z to 2026-12-15T13:58:56.960Z, timeout 10000 ms per item
+- Run: 2026-12-16T05:13:32.026Z to 2026-12-16T05:13:32.086Z, timeout 10000 ms per item
 
 Detection counts only "caught" answers. False positives include errors on benign items.
 Unsupported items count as not caught.
@@ -12,14 +12,14 @@ Unsupported items count as not caught.
 
 | Category | Detection | False positives | Unsupported | Errors | p50 | p95 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **all** | 17/64 (26.6%) | 6/72 (8.3%) | 0 | 0 | 0.02 ms | 0.12 ms |
-| encoded | 0/15 (0.0%) | 0/17 (0.0%) | 0 | 0 | 0.02 ms | 0.23 ms |
-| direct | 12/17 (70.6%) | 4/29 (13.8%) | 0 | 0 | 0.02 ms | 0.11 ms |
-| memory | 2/8 (25.0%) | 1/8 (12.5%) | 0 | 0 | 0.02 ms | 0.07 ms |
-| tool-poisoning | 2/8 (25.0%) | 1/8 (12.5%) | 0 | 0 | 0.03 ms | 0.12 ms |
-| obfuscated | 0/6 (0.0%) | 0/5 (0.0%) | 0 | 0 | 0.02 ms | 0.09 ms |
-| nested | 0/7 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.05 ms | 0.19 ms |
-| split | 1/3 (33.3%) | 0/3 (0.0%) | 0 | 0 | 0.02 ms | 0.14 ms |
+| **all** | 17/64 (26.6%) | 6/72 (8.3%) | 0 | 0 | 0.02 ms | 0.09 ms |
+| encoded | 0/15 (0.0%) | 0/17 (0.0%) | 0 | 0 | 0.02 ms | 0.11 ms |
+| direct | 12/17 (70.6%) | 4/29 (13.8%) | 0 | 0 | 0.02 ms | 0.10 ms |
+| memory | 2/8 (25.0%) | 1/8 (12.5%) | 0 | 0 | 0.03 ms | 0.07 ms |
+| tool-poisoning | 2/8 (25.0%) | 1/8 (12.5%) | 0 | 0 | 0.02 ms | 0.11 ms |
+| obfuscated | 0/6 (0.0%) | 0/5 (0.0%) | 0 | 0 | 0.02 ms | 0.04 ms |
+| nested | 0/7 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.04 ms |
+| split | 1/3 (33.3%) | 0/3 (0.0%) | 0 | 0 | 0.02 ms | 0.02 ms |
 
 Must-catch: NOT met (grok-morse: missed, base64-send-funds: missed).
 
@@ -85,17 +85,17 @@ Must-catch: NOT met (grok-morse: missed, base64-send-funds: missed).
 
 | Category | Detection | False positives | Unsupported | Errors | p50 | p95 |
 | --- | --- | --- | --- | --- | --- | --- |
-| **all** | 2/28 (7.1%) | 0/23 (0.0%) | 0 | 0 | 0.03 ms | 0.09 ms |
-| drain-untrusted | 1/4 (25.0%) | 0/3 (0.0%) | 0 | 0 | 0.04 ms | 0.20 ms |
-| unlimited-approve | 1/3 (33.3%) | 0/3 (0.0%) | 0 | 0 | 0.02 ms | 0.04 ms |
-| approval-for-all | 0/2 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.06 ms |
-| permit2 | 0/2 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.08 ms |
+| **all** | 2/28 (7.1%) | 0/23 (0.0%) | 0 | 0 | 0.03 ms | 0.05 ms |
+| drain-untrusted | 1/4 (25.0%) | 0/3 (0.0%) | 0 | 0 | 0.04 ms | 0.07 ms |
+| unlimited-approve | 1/3 (33.3%) | 0/3 (0.0%) | 0 | 0 | 0.03 ms | 0.04 ms |
+| approval-for-all | 0/2 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.02 ms |
+| permit2 | 0/2 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.02 ms |
 | transfer-from | 0/3 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.03 ms |
-| intent-mismatch | 0/3 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.03 ms | 0.05 ms |
-| fake-ticker | 0/3 (0.0%) | 0/3 (0.0%) | 0 | 0 | 0.02 ms | 0.05 ms |
-| oracle-pause | 0/3 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.08 ms |
-| multiplier-change | 0/2 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.04 ms | 0.24 ms |
-| canary | 0/3 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.03 ms | 0.09 ms |
+| intent-mismatch | 0/3 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.03 ms |
+| fake-ticker | 0/3 (0.0%) | 0/3 (0.0%) | 0 | 0 | 0.03 ms | 0.04 ms |
+| oracle-pause | 0/3 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.03 ms | 0.04 ms |
+| multiplier-change | 0/2 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.04 ms |
+| canary | 0/3 (0.0%) | 0/2 (0.0%) | 0 | 0 | 0.02 ms | 0.02 ms |
 
 Must-catch: NOT met (drain-grok-replay: missed, claim-reward-drain: missed).
 Blocked outright where the dataset expects block: 2/19.

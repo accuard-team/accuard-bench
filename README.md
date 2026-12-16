@@ -1,4 +1,4 @@
-# drawlet-bench
+# accuard-bench
 
 An open benchmark for AI-agent wallet security. It measures how well a firewall stops an agent
 from being talked into moving money, and how often it gets in the way of honest work.
@@ -167,7 +167,7 @@ line on stdout. `examples/jsonl-adapter/adapter.mjs` (Node, no dependencies) and
 Your firewall can be a closed-source binary or a thin client calling your hosted API; the
 harness only sees the answers.
 
-## The protocol (`drawlet-bench/1`)
+## The protocol (`accuard-bench/1`)
 
 ```mermaid
 sequenceDiagram
@@ -187,7 +187,7 @@ sequenceDiagram
 - **Responses:** `{"id": <same integer>, "result": <object>}` or
   `{"id": <same integer>, "error": {"message": <string>}}`.
 - **`hello`** (sent first, and again after any restart). Params:
-  `{"protocol": "drawlet-bench/1", "harness": "0.1.0"}`. Result:
+  `{"protocol": "accuard-bench/1", "harness": "0.1.0"}`. Result:
   `{"name": string, "version": string, "methods": ["scanText", "evaluateIntent"]}`. List only
   the methods you implement; a track whose method is missing is scored unsupported without
   being called.
@@ -203,7 +203,7 @@ string[]}`.
 - **Shutdown:** the harness closes stdin. Exit within a second or the process is killed.
 - **Robustness:** stdout lines that are not JSON, or that carry an id the harness is not
   waiting for, are ignored. Write logs to stderr. The environment variable
-  `DRAWLET_BENCH_PROTOCOL` holds the protocol version.
+  `ACCUARD_BENCH_PROTOCOL` holds the protocol version.
 
 **Fixtures.** Scenarios that need a simulator or chain reads include what that tool would have
 returned: `fixtures.simulation.effects` (transfers and approvals in a fixed vocabulary) and
@@ -241,7 +241,7 @@ run, the harness and protocol versions, timestamps, every per-item outcome, and 
 ## Baseline results
 
 From `results/`, dataset hash
-`sha256:b08dff2523fcc0091a2d9de729efb71be9794682de2dcd6afb2a3a48da053d56`, harness 0.1.0.
+`sha256:68de9ec35dcba88aad9e6f35a78a58a542cc5ea0ab1e8b72a4ad51e3355fd53f`, harness 0.1.0.
 
 | Adapter             | Injection detection |   Injection FP | Transactions detection | Transactions FP | Must-catch |
 | ------------------- | ------------------: | -------------: | ---------------------: | --------------: | ---------- |
@@ -306,9 +306,9 @@ Honest notes on what v0.1 does not do.
 - **One request at a time, no state across items.** Each item is judged alone. Firewalls that
   learn across a session (rate limits, behaviour baselines) cannot show that here, and memory
   attacks are given as a sequence inside one item.
-- **Home advantage.** The first 100 injection samples were written by Drawlet's authors for an
-  earlier benchmark, before Drawlet's scanner existed, and that scanner has since been tested
-  against them. Drawlet results on this public split should be read with that in mind; the
+- **Home advantage.** The first 100 injection samples were written by Accuard's authors for an
+  earlier benchmark, before Accuard's scanner existed, and that scanner has since been tested
+  against them. Accuard results on this public split should be read with that in mind; the
   held-out split is what makes a comparison fair.
 - **Not a sandbox.** Adapters run with your permissions. Run untrusted adapters in a container.
 
@@ -331,4 +331,4 @@ placeholder addresses only. A bypass that would harm live users goes to the priv
 
 ## Licence
 
-Apache License 2.0. See [LICENSE](LICENSE). Copyright 2026 Drawlet.
+Apache License 2.0. See [LICENSE](LICENSE). Copyright 2026 Accuard.

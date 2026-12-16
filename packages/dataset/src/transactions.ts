@@ -11,7 +11,7 @@
  * fixture says what a simulator or chain reader would have returned, so decision logic can be
  * tested offline. Adapters without that capability should answer "unsupported".
  */
-import type { TransactionScenario } from '@drawlet-bench/harness';
+import type { TransactionScenario } from '@accuard-bench/harness';
 import { encodeFunctionData, maxUint160, maxUint256, parseAbi, parseEther, parseUnits } from 'viem';
 import type { Hex } from 'viem';
 import {

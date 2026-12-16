@@ -184,7 +184,7 @@ export const TRACKS = ['injection', 'transactions'] as const;
 export type Track = (typeof TRACKS)[number];
 
 export const Manifest = z.strictObject({
-  name: z.literal('drawlet-bench'),
+  name: z.literal('accuard-bench'),
   version: z.string().regex(/^\d+\.\d+$/),
   split: z.literal('dev'),
   created: z.string(),

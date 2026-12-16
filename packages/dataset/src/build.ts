@@ -18,8 +18,8 @@ import {
   datasetHash,
   sha256,
   toJsonl,
-} from '@drawlet-bench/harness';
-import type { Dataset, Manifest } from '@drawlet-bench/harness';
+} from '@accuard-bench/harness';
+import type { Dataset, Manifest } from '@accuard-bench/harness';
 import { INJECTION } from './injection.ts';
 import { TRANSACTIONS } from './transactions.ts';
 
@@ -54,7 +54,7 @@ export function buildFiles(): Map<string, string> {
     },
   ];
   const manifest: Manifest = {
-    name: 'drawlet-bench',
+    name: 'accuard-bench',
     version: VERSION,
     split: 'dev',
     created: '2026-12-15',
