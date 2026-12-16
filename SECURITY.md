@@ -1,7 +1,7 @@
 # Security policy
 
 Report vulnerabilities as described in the Accuard security policy:
-https://github.com/accuard/.github/blob/main/SECURITY.md
+https://github.com/accuard-team/.github/blob/main/SECURITY.md
 
 ## Bypasses go there, not in a pull request
 
